@@ -41,6 +41,7 @@ header {
     margin-right: 20px;
     margin-bottom: 16px;
     color: white;
+    padding: 16px; /*just added this */
 }
 
 /*@media (condition) {
@@ -76,3 +77,9 @@ min-height & max-height */
 
 /* task 
 --> only from 650px to 800px make the background color in the body tag pink*/
+
+@media (max-width: 400px) {
+    .project-item {
+        width: 200px;
+    }
+}
